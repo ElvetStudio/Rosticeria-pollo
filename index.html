@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fdc107" />
+  <meta name="description" content="La Granja — delicioso pollo asado, guarniciones crujientes y combos familiares para compartir." />
+  <title>La Granja | Pollo para compartir</title>
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="stylesheet" href="css/style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
+ 
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Inicio de La Granja">
+        <span class="brand-mark" aria-hidden="true">🐓</span>
+        <span class="brand-copy"><span class="brand-name">La Granja</span><span class="brand-tag">Pollo para compartir</span></span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#home">Inicio</a>
+        <a href="#menu">Nuestro menú</a>
+        <a href="#combos">Combos</a>
+        <a href="#about">Nosotros</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-trigger" id="openCart" type="button" aria-label="Abrir carrito de compras">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-label">Mi carrito</span><span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero-content">
+        <span class="hero-kicker">🔥 Recién salido del asador</span>
+        <h1 id="heroTitle">Buena comida.<br /><span>Mejor</span> en compañía.</h1>
+        <p>Reúne a todos alrededor de la mesa con jugoso pollo asado, guarniciones doraditas y generosos combos para compartir.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#combos">Descubre nuestros combos <span aria-hidden="true">→</span></a>
+          <a class="btn btn-outline" href="#about">Nuestra historia</a>
+        </div>
+        <div class="hero-note"><span class="rating-stars" aria-label="Cinco estrellas">★★★★★</span><span><strong>Hecho para compartir</strong> · Preparado con cariño</span></div>
+      </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="benefits" aria-label="Lo mejor de La Granja">
+      <div class="container benefit-grid">
+        <div class="benefit"><span class="benefit-icon" aria-hidden="true">🍗</span><div><strong>Recién asado</strong><span>Sabor en cada bocado</span></div></div>
+        <div class="benefit"><span class="benefit-icon" aria-hidden="true">👨‍👩‍👧‍👦</span><div><strong>Hecho para compartir</strong><span>Combos para cada reunión</span></div></div>
+        <div class="benefit"><span class="benefit-icon" aria-hidden="true">❤️</span><div><strong>Servido con cariño</strong><span>Buena comida, momentos especiales</span></div></div>
+      </div>
+    </section>
+
+    <!-- Menu and combos -->
+    <section class="menu-section" id="menu">
+      <div class="container" id="combos">
+        <div class="section-heading">
+          <span class="eyebrow">Directo de nuestra cocina</span>
+          <h2>Encuentra tu nuevo <span style="color:var(--red)">favorito</span></h2>
+          <p>Elige un clásico, conviértelo en un festín familiar o disfruta de la pierna estilo navideño.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-product-card="classic">
+            <div class="product-image">
+              <img src="../img/pollosx.avif" alt="Pollo entero asado y dorado acompañado de papas fritas crujientes" loading="lazy" />
+              <span class="product-badge">El clásico</span>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row"><h3>Pollo asado</h3><span class="price">$280</span></div>
+              <p class="product-description">Una deliciosa comida de pollo asado. Perfecta para compartir en familia o con amigos.</p>
+              <div class="includes"><div class="includes-label">Este combo incluye</div><ul><li>8 piezas de pollo</li><li>Sin guarniciones</li></ul></div>
+              <div class="product-controls">
+                <input class="qty-input" type="number" min="1" max="99" step="1" value="1" aria-label="Cantidad de pollo asado clásico" />
+                <button class="btn add-btn" type="button" data-add="classic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Añadir al carrito</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card="family">
+            <div class="product-image">
+              <img src="../img/pork1.webp" alt="Guarniciones y ensalada frescas al estilo familiar, listas para compartir" loading="lazy" />
+              <span class="product-badge">Favorito de la familia</span>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row"><h3>Pierna Navideña</h3><span class="price">$280 Kg</span></div>
+              <p class="product-description">¡La comida familiar perfecta! Disfruta denuestra deliciosa pierna asada navideña.</p>
+              <div class="includes"><div class="includes-label">Este combo incluye</div><ul><li>solo la carne</li><li>Por ahora</li><li>no tenemos</li><li>Guarniciones</li><li>Extra</li></ul></div>
+              <div class="product-controls">
+                <input class="qty-input" type="number" min="1" max="99" step="1" value="1" aria-label="Cantidad de combo familiar" />
+                <button class="btn add-btn" type="button" data-add="family"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Añadir al carrito</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-card="crispy">
+            <div class="product-image">
+              <img src="../img/full.webp" alt="guarnicion completa" loading="lazy" />
+              <span class="product-badge">sin guarniciones</span>
+            </div>
+            <div class="product-body">
+              <div class="product-title-row"><h3>IMPORTANTE</h3><span class="price">$280</span></div>
+              <p class="product-description">Por ahora no tenemos guarniciones disponibles, solo es la pierna y el pollo, solo la carne ya preparada y marinada, con especias, vino y pasta de miso, etc. Ofreceremos las guarniciones en el futuro.</p>
+              <p>si es para fiestas, si se hacen las guarniciones pero bajo pedido</p>
+              <div class="includes"><div class="includes-label">Este combo incluye</div><ul><li>sin guarniciones</li></ul></div>
+              <div class="product-controls">
+                <input class="qty-input" type="number" min="1" max="99" step="1" value="1" aria-label="Cantidad de pollo empanizado crujiente" />
+                <button class="btn add-btn" type="button" data-add="crispy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg> Añadir al carrito</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="menu-footnote">Todos los precios están expresados en pesos mexicanos (MXN). Las fotografías de los productos son ilustrativas.</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-photo-wrap">
+          <img class="about-photo" src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=85" alt="Una mesa acogedora llena de comida lista para compartir" loading="lazy" />
+          <div class="about-stamp">BUENA COMIDA<br />BUEN ÁNIMO<br />LA GRANJA</div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">Un poco sobre nosotros</span>
+          <h2>Más que una comida. <span style="color:var(--red)">Una razón</span> para reunirnos.</h2>
+          <p>En La Granja creemos que los mejores momentos suceden alrededor de la mesa. Nuestro menú reúne sabores que reconfortan y porciones generosas, para que siempre haya suficiente para compartir.</p>
+          <p>Ya sea una cena rápida entre semana o un fin de semana con toda la familia, estamos aquí para que compartir algo delicioso sea muy fácil.</p>
+          <div class="about-points">
+            <div class="about-point"><span>🍗</span> Pollo que invita a reunirse</div>
+            <div class="about-point"><span>🥗</span> Guarniciones para todos los antojos</div>
+            <div class="about-point"><span>🤝</span> Combos generosos</div>
+            <div class="about-point"><span>😊</span> Atención amable</div>
+          </div>
+          <a class="btn" href="#menu">Descubre nuestros combos <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="cta-section">
+      <div class="container cta-inner">
+        <div><span class="eyebrow">Haz que esta noche sea deliciosa</span><h2>Reúne a tus seres queridos. Nosotros ponemos el pollo.</h2><p>Elige tu combo favorito y prepara la mesa.</p></div>
+        <a class="btn" href="#combos">Elige tu combo <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="eyebrow">Nos encantaría saber de ti</span>
+          <h2>Hablemos de <span style="color:var(--red)">pollo.</span></h2>
+          <p>¿Tienes preguntas sobre el menú o tu próxima comida familiar? Ponte en contacto con nosotros mediante los datos que aparecen abajo. Sustituye estos datos de ejemplo por la información real del restaurante antes de publicar la página.</p>
+          <div class="contact-details">
+            <div class="contact-item"><span class="contact-icon">📍</span><div><small>Visítanos</small><strong>[Dirección del restaurante]</strong></div></div>
+            <div class="contact-item"><span class="contact-icon">☎️</span><div><small>Llámanos</small><strong>[Número de teléfono del restaurante]</strong></div></div>
+            <div class="contact-item"><span class="contact-icon">🕒</span><div><small>Horario de atención</small><strong>[9:00 AM - 7:00 PM]</strong></div></div>
+          </div>
+        </div>
+        <div class="contact-card">
+          <h3>¿Listo para pedir?</h3>
+          <p>Inicia una conversación con La Granja por WhatsApp. Esta demostración utiliza un número provisional que debes sustituir.</p>
+          <a class="btn" href="https://wa.me/521XXXXXXXXXX" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">🐓</span><span class="brand-copy"><span class="brand-name">La Granja</span><span class="brand-tag">Pollo para compartir</span></span></a>
+          <p>Asado, crujiente y preparado para esos momentos que nos unen. La buena comida sabe aún mejor cuando se comparte.</p>
+          <div class="social-links" aria-label="Enlaces a redes sociales"><a href="#" aria-label="Instagram provisional">IG</a><a href="#" aria-label="Facebook provisional">f</a><a href="#" aria-label="TikTok provisional">Tk</a></div>
+        </div>
+        <div class="footer-col"><h4>Explora</h4><div class="footer-links"><a href="#home">Inicio</a><a href="#menu">Nuestro menú</a><a href="#combos">Combos</a><a href="#about">Nosotros</a><a href="#contact">Contacto</a></div></div>
+        <div class="footer-col"><h4>Ponte en contacto</h4><div class="footer-links"><a href="tel:+520000000000">[Número de teléfono]</a><a href="mailto:hello@example.com">[Correo electrónico]</a><a href="https://wa.me/521XXXXXXXXXX" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="#contact">[Dirección del restaurante]</a></div></div>
+        <div class="footer-col"><h4>Información</h4><div class="footer-links"><button type="button" data-policy="privacy">Política de privacidad</button><button type="button" data-policy="faq">Preguntas frecuentes</button><button type="button" data-policy="cookies">ESTA ES UNA PAGINA ESTATICA</button><button type="button" id="reopenCookieSettings">NO SE RECOPILA NINGUN DATO</button></div></div>
+      </div>
+      <div class="footer-bottom"><span>© ARVENTIS 2026. Todos los derechos reservados.</span><span>Hecho para disfrutar de buena comida y <strong>la mejor compañía.</strong></span></div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp: replace the placeholder number in this URL -->
+  <a class="whatsapp-float" href="https://wa.me/521XXXXXXXXXX" target="_blank" rel="noopener noreferrer" aria-label="Chatear con La Granja por WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3.2c-7.05 0-12.78 5.72-12.78 12.76 0 2.25.59 4.45 1.71 6.4L3.15 28.8l6.6-1.73a12.8 12.8 0 0 0 6.28 1.6h.01c7.04 0 12.77-5.73 12.78-12.77a12.7 12.7 0 0 0-3.75-9.04 12.7 12.7 0 0 0-9.03-3.66Zm0 23.3h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-3.92 1.03 1.05-3.82-.25-.4a10.56 10.56 0 0 1-1.62-5.64c0-5.82 4.73-10.55 10.56-10.55 2.82 0 5.47 1.1 7.46 3.09a10.5 10.5 0 0 1 3.09 7.47c0 5.82-4.74 10.55-10.57 10.55Zm5.8-7.9c-.32-.16-1.88-.93-2.17-1.04-.29-.1-.5-.16-.71.16-.21.32-.82 1.04-1 1.25-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.71-1.71-.98-2.34-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.56.08-.85.4-.29.32-1.11 1.08-1.11 2.63s1.14 3.05 1.3 3.26c.16.21 2.24 3.42 5.43 4.8.76.33 1.35.53 1.81.68.76.24 1.45.21 2 .13.61-.09 1.88-.77 2.14-1.51.27-.74.27-1.38.19-1.51-.08-.13-.29-.21-.61-.37Z"/></svg>
+  </a>
+
+  <!-- Cart backdrop and drawer -->
+  <div class="overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-modal="true" role="dialog" aria-hidden="true">
+    <div class="drawer-head"><h2>Tu carrito de compras</h2><button class="icon-btn" id="closeCart" type="button" aria-label="Cerrar carrito de compras"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m18 6-12 12M6 6l12 12"/></svg></button></div>
+    <div class="cart-items" id="cartItems" aria-live="polite"></div>
+    <div class="cart-summary">
+      <div class="summary-row"><span>Artículos</span><strong id="summaryItems">0</strong></div>
+      <div class="summary-row summary-total"><span>Total</span><strong id="summaryTotal">$0 MXN</strong></div>
+      <button class="btn" id="placeOrder" type="button">Realizar pedido <span aria-hidden="true">→</span></button>
+      <button class="btn btn-outline" id="continueShopping" type="button">Seguir comprando</button>
+      <p class="demo-note">Al realizar tu pedido, serás dirigido a WhatsApp Businesspara confirmar tu compra.</p>
+    </div>
+  </aside>
+
+  <!-- Cookie consent banner -->
+
+  <!-- Cookie preferences modal -->
+ 
+
+  <!-- Privacy / FAQ / Cookie policy modal -->
+
+  <script src="js/script.js" type="module"></script>
+</body>
+</html>
