@@ -7,15 +7,15 @@
     const PRODUCTS = {
       classic: {
         id: 'classic', name: 'Pollo asado clásico — 8 piezas', price: 280,
-        image: '../img/pollosx.avif'
+        image: 'img/pollosx.avif'
       },
       family: {
         id: 'family', name: '1 kg de pierna', price: 280,
-        image: '../img/pork1.webp'
+        image: 'img/pork1.webp'
       },
       crispy: {
         id: 'crispy', name: 'pierna o pollo', price: 280,
-        image: '../img/full.webp'
+        image: 'img/full.webp'
       }
     };
     const CART_STORAGE_KEY = 'la-granja-cart-v1';
